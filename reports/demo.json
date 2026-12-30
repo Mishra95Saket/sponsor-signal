@@ -1,0 +1,22 @@
+{
+  "data": "made-up sample",
+  "spellings_in_files": 1361,
+  "employers_after_matching_names": 1195,
+  "employers_scored": 1090,
+  "average_approval_rate": 0.9253,
+  "small_samples": {
+    "employers_with_a_perfect_raw_rate": 329,
+    "of_those_with_under_5_decisions": 31,
+    "top_100_after_adjusting_with_under_5_decisions": 0,
+    "fewest_decisions_in_top_100_after_adjusting": 35
+  },
+  "weights": {
+    "top": 25,
+    "average_kept_when_each_weight_moves_up_to_half": 22.1,
+    "kept_without_the_cap_exempt_part": 9,
+    "cap_exempt_in_top": 25,
+    "cap_exempt_share_of_all": 0.1404
+  },
+  "postings_compared": 500,
+  "postings_sent_to_the_model": 20
+}
